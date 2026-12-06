@@ -344,3 +344,11 @@ section { position: relative; }
   .masthead, .tools, .skip { display: none; }
   .opening { min-height: 0; }
 }
+
+/* analyses: report exhibit + links */
+.case-fig { margin: 26px 0 0; }
+.case-fig img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); border-radius: 2px; padding: 10px; }
+.case-fig figcaption { margin-top: 8px; font: 400 14px/1.45 var(--serif); color: var(--muted); }
+.case-links { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--rule); display: flex; flex-wrap: wrap; gap: 10px 26px; font: 600 15px var(--sans); }
+.case-links a { color: var(--figure); text-underline-offset: 3px; }
+.case-links a::after { content: " →"; }
