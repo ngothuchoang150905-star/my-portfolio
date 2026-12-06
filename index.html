@@ -1,474 +1,346 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ngo Thuc Hoang | Personal Portfolio</title>
-    <meta name="description" content="Personal portfolio of Ngo Thuc Hoang, Finance student at UEH. CFA Level 1, GPA 3.52, research in trade policy uncertainty and monetary policy spillovers.">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ngo Thuc Hoang · Annual Report, Year One</title>
+<meta name="description" content="Ngo Thuc Hoang, Controlling Trainee at MM Mega Market Vietnam. Finance meets technology: I understand the questions a controller asks and build the tools that answer them.">
+<meta property="og:title" content="Ngo Thuc Hoang · Annual Report, Year One">
+<meta property="og:description" content="Controlling Trainee who turned a tool for his own reports into the Controlling team's reporting platform.">
+<meta property="og:image" content="assets/portrait.png">
+<meta name="theme-color" content="#0e5c57">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+  (function () {
+    var d = document.documentElement;
+    try {
+      var q = new URLSearchParams(location.search);
+      var l = q.get('lang') || localStorage.getItem('lang'); if (l === 'vi' || l === 'en') d.lang = l;
+      var t = q.get('theme') || localStorage.getItem('theme');
+      if (t) d.dataset.theme = t; else if (matchMedia('(prefers-color-scheme: dark)').matches) d.dataset.theme = 'dark';
+    } catch (e) {}
+  })();
+</script>
 </head>
-<body class="dark-theme">
+<body>
+<a class="skip" href="#letter"><span class="en">Skip to content</span><span class="vi">Bỏ qua, vào nội dung</span></a>
 
-    <!-- Sticky Navigation -->
-    <header id="header">
-        <div class="container navbar">
-            <a href="#" class="logo">
-                <span class="gradient-text">Hoang</span>.Ngo
-            </a>
-            <nav class="nav-menu" id="nav-menu">
-                <a href="#about" class="nav-link">About</a>
-                <a href="#education" class="nav-link">Education & Skills</a>
-                <a href="#research" class="nav-link">Research</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </nav>
-            <div class="nav-actions">
-                <button id="theme-toggle" class="btn-icon" aria-label="Toggle theme">
-                    <i class="fa-solid fa-sun"></i>
-                </button>
-                <button id="mobile-menu-btn" class="btn-icon mobile-only" aria-label="Open menu">
-                    <i class="fa-solid fa-bars"></i>
-                </button>
-            </div>
-        </div>
-    </header>
+<header class="masthead">
+  <a class="mark" href="#top">N.T. Hoang <span class="en">· Annual Report 2026</span><span class="vi">· Báo cáo thường niên 2026</span></a>
+  <nav class="contents-nav" aria-label="Sections">
+    <a href="#letter"><span class="en">Letter</span><span class="vi">Thư</span></a>
+    <a href="#hub">Analytics Hub</a>
+    <a href="#analyses"><span class="en">Analyses</span><span class="vi">Phân tích</span></a>
+    <a href="#career"><span class="en">Career</span><span class="vi">Kinh nghiệm</span></a>
+    <a href="#education"><span class="en">Education</span><span class="vi">Học vấn</span></a>
+    <a href="#contact"><span class="en">Contact</span><span class="vi">Liên hệ</span></a>
+  </nav>
+  <div class="tools">
+    <button class="lang" type="button" data-action="lang" aria-label="Switch language / Đổi ngôn ngữ">
+      <span class="opt" data-l="en">EN</span><span class="opt" data-l="vi">VI</span>
+    </button>
+    <button class="theme" type="button" data-action="theme" aria-label="Toggle dark mode">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
+    </button>
+  </div>
+</header>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero-section">
-        <div class="container hero-grid">
-            <div class="hero-content">
-                <div class="badge-hero">
-                    <i class="fa-solid fa-graduation-cap"></i> Finance Student & Researcher
-                </div>
-                <h1 class="hero-title">
-                    Hi, I'm <span class="gradient-text">Ngo Thuc Hoang</span>
-                </h1>
-                <p class="hero-subtitle">
-                    An academically driven Finance student at <strong>UEH University</strong> (GPA 3.52/4.0) and <strong>CFA Level 1 Passed</strong> candidate. Specializing in financial modeling, quantitative econometric research, and market spillovers analysis.
-                </p>
-                <div class="hero-cta">
-                    <a href="#research" class="btn primary">Explore Research</a>
-                    <a href="./CV_NgoThucHoang.pdf" class="btn secondary" download><i class="fa-solid fa-download"></i> CV (EN)</a>
-                    <a href="./CV_NgoThucHoang_VI.pdf" class="btn secondary" download><i class="fa-solid fa-download"></i> CV (VI)</a>
-                </div>
-            </div>
-            <div class="hero-image-wrapper">
-                <div class="avatar-glow"></div>
-                <div class="avatar-container">
-                    <img src="Anhcv_shirt_white_polished.png" alt="Ngo Thuc Hoang" class="avatar-img" onerror="this.src='Anhcv.jpg'">
-                </div>
-            </div>
-        </div>
-    </section>
+<main id="top">
 
-    <!-- About Section -->
-    <section id="about" class="section-padding">
-        <div class="container scroll-reveal">
-            <div class="section-header text-center">
-                <h2 class="section-title">About Me</h2>
-                <div class="underline mx-auto"></div>
-            </div>
-            <div class="about-grid">
-                <div class="about-card glass">
-                    <h3>Who I Am</h3>
-                    <p>
-                        I am currently a third-year undergraduate student enrolled in the English-taught program of the Finance Department at the University of Economics Ho Chi Minh City (UEH). With only one internship semester remaining, I am preparing to transition into a full-time financial analyst or research professional.
-                    </p>
-                    <p>
-                        My passion lies in bridging academic economic theories with computational finance. I enjoy analyzing market volatilities, interest rate actions, and geopolitics to find empirical trends that help investors and institutions make optimal risk-adjusted decisions.
-                    </p>
-                </div>
-                <div class="stats-grid">
-                    <div class="stat-card glass text-center">
-                        <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
-                        <div class="stat-number">3.52 <span class="stat-scale">/ 4.0</span></div>
-                        <div class="stat-label">Cumulative GPA</div>
-                    </div>
-                    <div class="stat-card glass text-center cfa-featured">
-                        <div class="stat-icon"><i class="fa-solid fa-certificate"></i></div>
-                        <div class="stat-number">CFA <span class="stat-scale">Lvl 1</span></div>
-                        <div class="stat-label">Passed First Attempt</div>
-                    </div>
-                    <div class="stat-card glass text-center">
-                        <div class="stat-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
-                        <div class="stat-number">2 <span class="stat-scale">Papers</span></div>
-                        <div class="stat-label">Scientific Research</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education & Skills Section -->
-    <section id="education" class="section-padding bg-alt">
-        <div class="container scroll-reveal">
-            <div class="section-header text-center">
-                <h2 class="section-title">Education & Credentials</h2>
-                <div class="underline mx-auto"></div>
-            </div>
-            <div class="edu-skills-grid">
-                <!-- Education Timeline -->
-                <div class="edu-card glass">
-                    <div class="edu-card-header">
-                        <i class="fa-solid fa-building-columns icon-header"></i>
-                        <h3>Academic History</h3>
-                    </div>
-                    <div class="edu-timeline">
-                        <div class="timeline-item">
-                            <div class="timeline-dot"></div>
-                            <span class="timeline-date">2023 - Dec 2026</span>
-                            <h4>Bachelor of Finance</h4>
-                            <h5>University of Economics Ho Chi Minh City (UEH)</h5>
-                            <p class="edu-desc">
-                                Fully English-taught program. Focused heavily on quantitative finance, market analysis, and research methodologies.
-                            </p>
-                            <span class="timeline-badge">GPA: 3.52/4.0</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Skills & Certifications -->
-                <div class="skills-card glass">
-                    <div class="skills-card-header">
-                        <i class="fa-solid fa-id-card icon-header"></i>
-                        <h3>Skills & Certifications</h3>
-                    </div>
-                    <div class="skills-section">
-                        <h4>Professional Credentials</h4>
-                        <div class="chips-container">
-                            <span class="chip gold"><i class="fa-solid fa-award"></i> CFA Level 1 Passed</span>
-                            <span class="chip blue"><i class="fa-solid fa-language"></i> IELTS Academic 6.0 (2022)</span>
-                            <span class="chip blue"><i class="fa-solid fa-chart-line"></i> Power BI Data Analyst Certified</span>
-                            <span class="chip text-chip"><i class="fa-solid fa-file-word"></i> MOS Word</span>
-                            <span class="chip text-chip"><i class="fa-solid fa-file-excel"></i> MOS Excel</span>
-                            <span class="chip text-chip"><i class="fa-solid fa-file-powerpoint"></i> MOS PowerPoint</span>
-                        </div>
-                    </div>
-                    <div class="skills-section">
-                        <h4>Financial & Quantitative Competencies</h4>
-                        <div class="skills-bar-wrapper">
-                            <div class="skill-info">
-                                <span>Econometric Modeling (GARCH, VAR, Event Studies)</span>
-                                <span>Advanced</span>
-                            </div>
-                            <div class="skill-progress-bar"><div class="progress" style="width: 90%;"></div></div>
-                        </div>
-                        <div class="skills-bar-wrapper">
-                            <div class="skill-info">
-                                <span>Financial Analysis & Valuation (DCF, CAPM)</span>
-                                <span>Advanced</span>
-                            </div>
-                            <div class="skill-progress-bar"><div class="progress" style="width: 85%;"></div></div>
-                        </div>
-                        <div class="skills-bar-wrapper">
-                            <div class="skill-info">
-                                <span>Data Visualization (Power BI, Excel Dashboard)</span>
-                                <span>Advanced</span>
-                            </div>
-                            <div class="skill-progress-bar"><div class="progress" style="width: 90%;"></div></div>
-                        </div>
-                        <div class="skills-bar-wrapper">
-                            <div class="skill-info">
-                                <span>Client Relations & Proposal Formulation</span>
-                                <span>Intermediate</span>
-                            </div>
-                            <div class="skill-progress-bar"><div class="progress" style="width: 75%;"></div></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Research Section -->
-    <section id="research" class="section-padding">
-        <div class="container scroll-reveal">
-            <div class="section-header text-center">
-                <h2 class="section-title">Academic Research</h2>
-                <p class="section-subtitle">Pioneering analysis on global policy shocks and financial market transmission.</p>
-                <div class="underline mx-auto"></div>
-            </div>
-            <div class="research-grid">
-                <!-- Research Card 1 -->
-                <div class="research-card glass scroll-reveal" data-paper="paper1">
-                    <div class="card-tag">iCOB 2025 / COBRP 2025</div>
-                    <h3 class="card-title">Impact of the US-China Trade War on Asia Pacific's Stock Market Performance</h3>
-                    <p class="card-summary">
-                        Investigates how Trump's trade policies and Trade Policy Uncertainty (TPU) propagate shocks, abnormal returns, and conditional volatility across 12 APAC exchanges and 10 Vietnam VN-Index sectors in 2025.
-                    </p>
-                    <div class="card-methodology">
-                        <span class="method-badge">ARMAX-GARCH-M</span>
-                        <span class="method-badge">DCC-GARCH</span>
-                    </div>
-                    <button class="btn card-btn text-gradient">Read Analysis <i class="fa-solid fa-arrow-right"></i></button>
-                </div>
-
-                <!-- Research Card 2 -->
-                <div class="research-card glass scroll-reveal" data-paper="paper2">
-                    <div class="card-tag">CELG 2025 Presentation</div>
-                    <h3 class="card-title">Stock Market Reactions to U.S. Fed Rate Cuts: A Comparative U.S. - Vietnam Study</h3>
-                    <p class="card-summary">
-                        A comparative study measuring abnormal returns and dynamic volatility spillovers across 10 sectors in the U.S. and Vietnam during the 2019–2020 (COVID-19) and 2024–2025 recovery cycles.
-                    </p>
-                    <div class="card-methodology">
-                        <span class="method-badge">Event Study</span>
-                        <span class="method-badge">Diebold-Yilmaz VAR</span>
-                    </div>
-                    <button class="btn card-btn text-gradient">Read Analysis <i class="fa-solid fa-arrow-right"></i></button>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section id="experience" class="section-padding bg-alt">
-        <div class="container scroll-reveal">
-            <div class="section-header text-center">
-                <h2 class="section-title">Professional Experience</h2>
-                <div class="underline mx-auto"></div>
-            </div>
-            <div class="timeline-container scroll-reveal">
-                <div class="timeline-card glass">
-                    <div class="timeline-header">
-                        <div class="timeline-title-group">
-                            <span class="job-date"><i class="fa-regular fa-calendar"></i> 3-Month Internship</span>
-                            <h3>Account Intern</h3>
-                            <h4>Brainad Marketing Agency</h4>
-                        </div>
-                        <div class="timeline-logo"><i class="fa-solid fa-bullhorn"></i></div>
-                    </div>
-                    <ul class="timeline-bullets">
-                        <li>
-                            <strong>Client & Project Management:</strong> Supported the client relationship team in bridging client demands with internal creative departments, drafting project briefs, and monitoring delivery calendars.
-                        </li>
-                        <li>
-                            <strong>Market Intelligence:</strong> Conducted market research and comprehensive competitor analysis to provide key strategic insights for pitching proposals and developing client marketing campaigns.
-                        </li>
-                        <li>
-                            <strong>Cross-functional Collaboration:</strong> Partnered closely with creative, digital operations, and designer groups to ensure timely and aligned executions of dynamic marketing campaigns.
-                        </li>
-                    </ul>
-                    <div class="chips-container mt-3">
-                        <span class="chip small">Client Relations</span>
-                        <span class="chip small">Market Research</span>
-                        <span class="chip small">Project Coordination</span>
-                        <span class="chip small">Strategic Briefing</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section-padding">
-        <div class="container scroll-reveal">
-            <div class="section-header text-center">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Let's discuss academic research opportunities, professional placements, or collaborative projects.</p>
-                <div class="underline mx-auto"></div>
-            </div>
-            <div class="contact-grid">
-                <!-- Info cards -->
-                <div class="contact-info-wrapper">
-                    <div class="info-card glass">
-                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
-                        <div>
-                            <h4>Email Me</h4>
-                            <p><a href="mailto:ngothuchoang150905@gmail.com" class="contact-link">ngothuchoang150905@gmail.com</a></p>
-                        </div>
-                    </div>
-                    <div class="info-card glass">
-                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
-                        <div>
-                            <h4>Phone</h4>
-                            <p><a href="tel:+84832600277" class="contact-link">+84 83 260 0277</a></p>
-                        </div>
-                    </div>
-                    <div class="info-card glass">
-                        <div class="info-icon"><i class="fa-brands fa-linkedin-in"></i></div>
-                        <div>
-                            <h4>LinkedIn Connection</h4>
-                            <p><a href="https://www.linkedin.com/in/th%C3%BAc-ho%C3%A0ng-ng%C3%B4-92a282347" class="contact-link" target="_blank">LinkedIn Profile</a></p>
-                        </div>
-                    </div>
-                    <div class="info-card glass">
-                        <div class="info-icon"><i class="fa-solid fa-file-pdf"></i></div>
-                        <div>
-                            <h4>Professional Resume</h4>
-                            <p>
-                                <a href="./CV_NgoThucHoang.pdf" class="contact-link" download>Download CV (EN)</a> | 
-                                <a href="./CV_NgoThucHoang_VI.pdf" class="contact-link" download>Download CV (VI)</a>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Contact Form -->
-                <div class="contact-form-wrapper glass">
-                    <form id="contact-form" action="#" method="POST">
-                        <div class="form-group">
-                            <label for="form-name">Full Name</label>
-                            <input type="text" id="form-name" placeholder="John Doe" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="form-email">Email Address</label>
-                            <input type="email" id="form-email" placeholder="john@example.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="form-message">Your Message</label>
-                            <textarea id="form-message" rows="5" placeholder="I would like to discuss..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn primary w-full">Send Message <i class="fa-solid fa-paper-plane ms-2"></i></button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container footer-content text-center">
-            <p>&copy; 2026 Ngo Thuc Hoang. Built with Vanilla Web Technologies. All rights reserved.</p>
-            <p class="small text-muted mt-2">Connecting academic economics research with quantitative finance.</p>
-        </div>
-    </footer>
-
-    <!-- RESEARCH MODALS -->
-    <!-- Modal 1: Paper 1 -->
-    <div class="modal-overlay" id="modal-paper1" aria-hidden="true">
-        <div class="modal-container glass">
-            <button class="modal-close" aria-label="Close modal">&times;</button>
-            <div class="modal-body">
-                <span class="modal-tag">Research Paper 1 | iCOB 2025 & COBRP 2025</span>
-                <h2 class="modal-title">Impact of the US-China Trade War on Asia Pacific's Stock Market Performance: Challenges and Sustainable Approaches</h2>
-                
-                <!-- Tabs Navigation -->
-                <div class="modal-tabs">
-                    <button class="tab-btn active" data-tab="tab1-abstract">Abstract</button>
-                    <button class="tab-btn" data-tab="tab1-methodology">Methodology</button>
-                    <button class="tab-btn" data-tab="tab1-findings">Key Findings & SDG 8</button>
-                </div>
-
-                <!-- Tabs Content -->
-                <div class="tab-content-wrapper">
-                    <!-- Abstract -->
-                    <div class="tab-content active" id="tab1-abstract">
-                        <p>
-                            Studies on the impact of the US-China trade war on financial markets over time have been conducted at many levels. Moving beyond historical 2018–2020 periods, this paper shifts attention to the 2025 period, highlighting how ongoing Trade Policy Uncertainty (TPU) continues to influence 12 Asia-Pacific financial markets and sectoral dynamics inside Vietnam.
-                        </p>
-                        <p>
-                            The research focuses on evaluating how trade conflict shocks influence abnormal returns, volatility behavior, and spillover effects across APAC stock exchanges and 10 industry groups within Vietnam’s VN-Index in 2025. It links financial resilience with United Nations SDG 8 (Decent Work and Economic Growth), offering a forward-looking perspective on sustaining growth amid prolonged trade tensions.
-                        </p>
-                    </div>
-                    <!-- Methodology -->
-                    <div class="tab-content" id="tab1-methodology">
-                        <h4>Mô hình hóa Biến động và Tác động Shock (ARMAX-GARCH-M & DCC)</h4>
-                        <p>
-                            The paper adopts a advanced volatility modeling framework:
-                        </p>
-                        <ul>
-                            <li>
-                                <strong>Risk-Return Trade-off:</strong> Draws on the GARCH-in-Mean (GARCH-M) specification, introducing a conditional volatility risk premium term into the mean equation to capture how investors price assets under policy stress.
-                            </li>
-                            <li>
-                                <strong>ARMAX-GARCH-M (TPU):</strong> Integrates Trade Policy Uncertainty (TPU) as an exogenous variance regressor to measure its direct impact on conditional variance behavior.
-                            </li>
-                            <li>
-                                <strong>DCC-GARCH:</strong> Employs Dynamic Conditional Correlation (DCC) to trace the time-varying connectedness, identifying which economies act as primary transmitters or receivers of volatility.
-                            </li>
-                        </ul>
-                    </div>
-                    <!-- Findings -->
-                    <div class="tab-content" id="tab1-findings">
-                        <h4>Academic and Practical Insights</h4>
-                        <ul>
-                            <li>
-                                <strong>Regional Transmission:</strong> Empirically maps the volatility connectedness of the 12 APAC markets, identifying Hong Kong as a key intermediary in absorbing and transmitting volatility between US, China, and APAC markets.
-                            </li>
-                            <li>
-                                <strong>Sectoral Sensitivity (Vietnam):</strong> Pinpoints Vietnamese industries with higher or lower sensitivity to tariff shocks, supporting portfolios in risk mitigation.
-                            </li>
-                            <li>
-                                <strong>SDG 8 Integration:</strong> Demonstrates that maintaining financial market stability through active risk pricing directly supports long-term economic growth and decent work opportunities in trade-exposed emerging markets.
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
+<!-- ============ COVER + HIGHLIGHTS ============ -->
+<section class="spread opening" aria-labelledby="name">
+  <div class="cover">
+    <div class="cover-year" aria-hidden="true">26</div>
+    <div class="cover-body">
+      <h1 id="name">Ngô Thúc<br>Hoàng</h1>
+      <p class="position">
+        <span class="en">I understand the questions FP&amp;A and controlling ask, and I build the tools that answer them.</span>
+        <span class="vi">Tôi hiểu những câu hỏi FP&amp;A và Controlling cần trả lời, và tự xây công cụ để trả lời chúng.</span>
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="CV_NgoThucHoang.pdf" download data-cv>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></svg>
+          <span class="en">Download CV</span><span class="vi">Tải CV</span>
+        </a>
+        <a class="btn btn-line" href="#hub"><span class="en">Read the Analytics Hub review</span><span class="vi">Đọc về Analytics Hub</span></a>
+      </div>
     </div>
+    <p class="cover-foot">
+      <span>Controlling Trainee · MM Mega Market Vietnam</span>
+    </p>
+  </div>
 
-    <!-- Modal 2: Paper 2 -->
-    <div class="modal-overlay" id="modal-paper2" aria-hidden="true">
-        <div class="modal-container glass">
-            <button class="modal-close" aria-label="Close modal">&times;</button>
-            <div class="modal-body">
-                <span class="modal-tag">Research Paper 2 | CELG 2025 Presentation</span>
-                <h2 class="modal-title">Stock Market Reactions to U.S. Fed Rate Cuts: A Comparative Event Study of the U.S. and Vietnam, with an Analysis of Spillovers between the two Markets and within Vietnam's Sectors (2019 - 2020 & 2024 - 2025)</h2>
-                
-                <!-- Tabs Navigation -->
-                <div class="modal-tabs">
-                    <button class="tab-btn active" data-tab="tab2-abstract">Abstract</button>
-                    <button class="tab-btn" data-tab="tab2-methodology">Methodology</button>
-                    <button class="tab-btn" data-tab="tab2-findings">Key Findings & SDG 8</button>
-                </div>
+  <div class="highlights">
+    <h2 class="page-title"><span class="en">Highlights of the year</span><span class="vi">Điểm nổi bật trong năm</span></h2>
+    <dl class="figures">
+      <div class="fig">
+        <dt>6<a class="nref" href="#n1" aria-label="Note 1">1</a></dt>
+        <dd><span class="en">reporting systems in one portal, designed and built on my own</span><span class="vi">hệ thống báo cáo trong một cổng, tự thiết kế và tự viết</span></dd>
+      </div>
+      <div class="fig">
+        <dt>31<a class="nref" href="#n2" aria-label="Note 2">2</a></dt>
+        <dd><span class="en">store P&amp;Ls, from about a week of work to a few clicks</span><span class="vi">P&amp;L store, từ khoảng một tuần làm việc còn vài cú click</span></dd>
+      </div>
+      <div class="fig">
+        <dt>CFO<span class="arrow" aria-hidden="true">→</span>CEO<a class="nref" href="#n3" aria-label="Note 3">3</a></dt>
+        <dd><span class="en">the CFO reviewed it in a dedicated meeting, then introduced it to the CEO</span><span class="vi">CFO họp riêng để nghe trình bày, rồi giới thiệu lên CEO</span></dd>
+      </div>
+      <div class="fig">
+        <dt>3.58<a class="nref" href="#n4" aria-label="Note 4">4</a></dt>
+        <dd><span class="en">GPA, UEH Finance, Very Good · thesis 4.0 on F&amp;B commodity/FX risk</span><span class="vi">GPA, Tài chính UEH, loại Giỏi · khoá luận 4.0 về rủi ro hàng hoá/tỷ giá ngành F&amp;B</span></dd>
+      </div>
+    </dl>
+    <ol class="notes notes-inline">
+      <li id="n1"><span class="en">Sales &amp; Margin, B2B, Store &amp; Category Insights, Finance Dashboard, P&amp;L by Store, Market News, behind one sign-in.</span><span class="vi">Sales &amp; Margin, B2B, Store &amp; Category Insights, Finance Dashboard, P&amp;L by Store, Market News, chung một lần đăng nhập.</span></li>
+      <li id="n2"><span class="en">Every store in the chain. Template approved by the Head of Controlling and the Controlling Manager.</span><span class="vi">Toàn bộ store của chuỗi. Mẫu được Head of Controlling và Controlling Manager duyệt.</span></li>
+      <li id="n3"><span class="en">After the Head of Controlling adopted it and introduced it to the CFO.</span><span class="vi">Sau khi Head of Controlling đưa vào dùng và giới thiệu cho CFO.</span></li>
+      <li id="n4"><span class="en">Bachelor of Finance, graduation ceremony March 2027.</span><span class="vi">Cử nhân Tài chính, lễ tốt nghiệp tháng 3/2027.</span></li>
+    </ol>
+    <nav class="toc" aria-label="Contents">
+      <a href="#letter"><b>02</b><span class="en">Letter</span><span class="vi">Thư</span></a>
+      <a href="#hub"><b>04</b>Analytics Hub</a>
+      <a href="#analyses"><b>10</b><span class="en">Analyses</span><span class="vi">Phân tích</span></a>
+      <a href="#career"><b>12</b><span class="en">Career</span><span class="vi">Kinh nghiệm</span></a>
+      <a href="#education"><b>14</b><span class="en">Education</span><span class="vi">Học vấn</span></a>
+      <a href="#contact"><b>16</b><span class="en">Contact</span><span class="vi">Liên hệ</span></a>
+    </nav>
+  </div>
+</section>
 
-                <!-- Tabs Content -->
-                <div class="tab-content-wrapper">
-                    <!-- Abstract -->
-                    <div class="tab-content active" id="tab2-abstract">
-                        <p>
-                            This research evaluates and compares U.S. and Vietnamese stock market reactions to conventional Federal Reserve policy rate cuts. It assesses the short-term market reaction magnitude and compares the responses of 10 industry groups within each country.
-                        </p>
-                        <p>
-                            To capture evolving investor behavior, the comparative analysis is conducted across two distinct macroeconomic cycles: the pre-pandemic normal phase (2019–2020) and the post-pandemic recovery/tightening turnaround phase (2024–2025). The study also maps volatility transmission, investigating cross-border spillovers from the U.S. to Vietnam and intra-market spillovers between domestic sectors.
-                        </p>
-                    </div>
-                    <!-- Methodology -->
-                    <div class="tab-content" id="tab2-methodology">
-                        <h4>Event Study & VAR Spillover Framework</h4>
-                        <p>
-                            The paper utilizes a integrated methodological framework:
-                        </p>
-                        <ul>
-                            <li>
-                                <strong>Event Study:</strong> Computes Abnormal Returns (AR) and Cumulative Abnormal Returns (CAR) around Fed rate cut announcement windows to evaluate market efficiency and short-term announcement sensitivity.
-                            </li>
-                            <li>
-                                <strong>Diebold & Yilmaz (2012) Spillover Index:</strong> Applies a Vector Autoregression (VAR) framework with generalized forecast-error variance decompositions (GFEVD) to build a connectedness matrix.
-                            </li>
-                            <li>
-                                <strong>Cross-Border & Intra-Market Connectedness:</strong> Captures both international transmission (US to Vietnam sectors) and domestic sector-to-sector volatility propagation.
-                            </li>
-                        </ul>
-                    </div>
-                    <!-- Findings -->
-                    <div class="tab-content" id="tab2-findings">
-                        <h4>Main Results & Policy Relevance</h4>
-                        <ul>
-                            <li>
-                                <strong>Macro Comparisons:</strong> Establishes that while unexpected rate cuts trigger general liquidity relief, responses vary heavily between pre-pandemic and post-pandemic cycles, reflecting changes in market risk-aversion.
-                            </li>
-                            <li>
-                                <strong>Transmission Roles:</strong> Identifies which specific industries act as net risk transmitters versus net receivers of volatility inside HOSE (Vietnam) and U.S. markets.
-                            </li>
-                            <li>
-                                <strong>Practical Application:</strong> Guides retail and institutional investors in developing sectoral hedging strategies, and assists state regulators in maintaining macro-prudential stability against external currency/monetary shocks (aligned with SDG 8).
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
+<!-- ============ LETTER ============ -->
+<section id="letter" class="spread letter" aria-labelledby="letter-h">
+  <figure class="portrait">
+    <img src="assets/portrait.png" alt="Ngô Thúc Hoàng" width="1024" height="1024" loading="lazy">
+    <figcaption>Ngô Thúc Hoàng<br><span class="en">Controlling Trainee, Ho Chi Minh City</span><span class="vi">Controlling Trainee, TP. Hồ Chí Minh</span></figcaption>
+  </figure>
+  <div class="letter-body">
+    <p class="folio">02</p>
+    <h2 id="letter-h"><span class="en">A letter to the reader</span><span class="vi">Thư gửi người đọc</span></h2>
+    <div class="prose en">
+      <p>I joined MM Mega Market as a Controlling Trainee on 3 September 2026. My job was to produce reports, and much of it was the same Excel routine every day.</p>
+      <p>So I wrote tools to do it for me. With my Head of Controlling's feedback they kept getting better; she took them to the CFO, who held a review with us and introduced them to the CEO.</p>
+      <p>What I learned is that the value is not the code. It is knowing which number a controller needs to see to make a decision, and building exactly that. That is the work I want to keep doing in FP&amp;A: standing between the business question and the tool that answers it.</p>
     </div>
+    <div class="prose vi">
+      <p>Tôi vào MM Mega Market với vai trò Controlling Trainee ngày 3/9/2026. Việc của tôi là làm báo cáo, và phần lớn là những thao tác Excel lặp lại mỗi ngày.</p>
+      <p>Vì vậy tôi tự viết công cụ để làm thay. Qua góp ý của chị Head of Controlling, công cụ ngày càng hoàn thiện; chị đưa lên CFO, CFO họp riêng để nghe trình bày và giới thiệu lên CEO.</p>
+      <p>Điều tôi học được là giá trị không nằm ở code, mà ở chỗ biết người làm Controlling cần nhìn con số nào để ra quyết định, rồi xây đúng thứ đó. Đó là việc tôi muốn tiếp tục làm trong FP&amp;A: đứng giữa câu hỏi kinh doanh và công cụ trả lời nó.</p>
+    </div>
+    <p class="signoff">Ngô Thúc Hoàng<span><span class="en">December 2026</span><span class="vi">Tháng 12/2026</span></span></p>
+  </div>
+</section>
 
-    <!-- Scripts -->
-    <script src="script.js"></script>
+<!-- ============ ANALYTICS HUB ============ -->
+<section id="hub" class="hub" aria-labelledby="hub-h">
+  <header class="section-head">
+    <p class="folio">04</p>
+    <h2 id="hub-h"><span class="en">Review of operations: the Analytics Hub</span><span class="vi">Báo cáo hoạt động: Analytics Hub</span></h2>
+    <p class="lead">
+      <span class="en">Six reporting systems behind one sign-in, now moving to company servers with IT.</span>
+      <span class="vi">Sáu hệ thống báo cáo sau một lần đăng nhập, đang cùng IT đưa lên server công ty.</span>
+    </p>
+  </header>
+
+  <!-- milestones -->
+  <div class="block" id="milestones">
+    <h3><span class="en">How it grew</span><span class="vi">Hệ thống lớn lên thế nào</span></h3>
+    <ol class="line" data-draw>
+      <li><b><span class="en">My own reports, automated</span><span class="vi">Tự động hoá báo cáo của chính mình</span></b><span class="en">Python scripts replace a daily Excel routine.</span><span class="vi">Script Python thay cho thao tác Excel mỗi ngày.</span></li>
+      <li><b><span class="en">Head of Controlling adopts it</span><span class="vi">Head of Controlling đưa vào dùng</span></b><span class="en">She sees added value; each round of her feedback improves it.</span><span class="vi">Chị thấy giá trị gia tăng; mỗi vòng góp ý làm công cụ tốt hơn.</span></li>
+      <li><b><span class="en">Dedicated review with the CFO</span><span class="vi">Buổi họp riêng với CFO</span></b><span class="en">I present the system; the CFO calls it a strong foundation to build on.</span><span class="vi">Tôi trình bày hệ thống; CFO đánh giá là nền tảng tốt để phát triển tiếp.</span></li>
+      <li><b><span class="en">Introduced to the CEO</span><span class="vi">Được giới thiệu lên CEO</span></b><span class="en">Top management now knows the work.</span><span class="vi">Ban lãnh đạo cấp cao biết đến hệ thống.</span></li>
+      <li><b><span class="en">Beyond Finance</span><span class="vi">Ra ngoài phòng Tài chính</span></b><span class="en">The MIS Director asks for store and merchandise views; I design Store &amp; Category Insights.</span><span class="vi">MIS Director muốn mở rộng xuống store và Merchandise; tôi thiết kế Store &amp; Category Insights.</span></li>
+      <li class="now"><b><span class="en">Now: moving to company servers</span><span class="vi">Hiện tại: đưa lên server công ty</span></b><span class="status s-progress"><i></i><span class="en">In progress</span><span class="vi">Đang làm</span></span></li>
+    </ol>
+  </div>
+
+  <!-- before / after -->
+  <div class="block compare">
+    <h3><span class="en">What changed for the team</span><span class="vi">Điều đã thay đổi với cả phòng</span></h3>
+    <table class="ledger">
+      <thead><tr><th scope="col"><span class="en">Task</span><span class="vi">Công việc</span></th><th scope="col"><span class="en">Before, in Excel</span><span class="vi">Trước đây, trên Excel</span></th><th scope="col"><span class="en">Now, in the Analytics Hub</span><span class="vi">Nay, trên Analytics Hub</span></th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><span class="en">P&amp;L for all 31 stores</span><span class="vi">P&amp;L cho cả 31 store</span></th><td><span class="en">About a week</span><span class="vi">Khoảng một tuần</span></td><td><span class="en">A few clicks, on an approved template</span><span class="vi">Vài cú click, theo mẫu đã duyệt</span></td></tr>
+        <tr><th scope="row"><span class="en">Drill from department to article</span><span class="vi">Xem từ ngành hàng xuống mã hàng</span></th><td><span class="en">Hours of filtering</span><span class="vi">Mất hàng giờ lọc số</span></td><td><span class="en">One view: department, class, supplier, article</span><span class="vi">Một màn hình: ngành, class, nhà cung cấp, mã hàng</span></td></tr>
+        <tr><th scope="row"><span class="en">Promotion, clearance, regular price</span><span class="vi">Khuyến mãi, thanh lý, giá thường</span></th><td><span class="en">Not visible separately</span><span class="vi">Không tách được</span></td><td><span class="en">Split side by side, with margin per unit</span><span class="vi">Tách riêng, kèm margin mỗi đơn vị</span></td></tr>
+        <tr><th scope="row"><span class="en">Data freshness</span><span class="vi">Độ mới của dữ liệu</span></th><td><span class="en">Whenever someone rebuilt the file</span><span class="vi">Khi có người làm lại file</span></td><td><span class="en">Refreshed every 30 minutes</span><span class="vi">Tự cập nhật mỗi 30 phút</span></td></tr>
+        <tr><th scope="row"><span class="en">Weekly Sales Meeting pack</span><span class="vi">Tài liệu họp Weekly Sales</span></th><td><span class="en">Built by hand</span><span class="vi">Làm tay</span></td><td><span class="en">One click to editable PowerPoint and Excel</span><span class="vi">Một click ra PowerPoint và Excel sửa được</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- architecture -->
+  <div class="block" id="architecture">
+    <h3><span class="en">How it is built</span><span class="vi">Hệ thống được xây thế nào</span></h3>
+    <div class="arch">
+      <div class="arch-col">
+        <div class="node node-src"><b><span class="en">ERP / BI reports</span><span class="vi">Báo cáo ERP / BI</span></b><span class="en">downloaded every 30 min</span><span class="vi">tự tải mỗi 30 phút</span></div>
+        <div class="flow" aria-hidden="true"></div>
+        <div class="node"><b><span class="en">Processing &amp; cache</span><span class="vi">Xử lý &amp; cache</span></b><span>pandas · parquet</span></div>
+        <div class="flow" aria-hidden="true"></div>
+        <div class="node node-portal"><b>Portal</b><span>FastAPI</span></div>
+      </div>
+      <ul class="arch-systems">
+        <li>Sales &amp; Margin</li><li>B2B</li><li>Store &amp; Category Insights</li><li>Finance Dashboard</li><li>P&amp;L by Store</li><li>Market News</li>
+      </ul>
+      <ul class="callouts">
+        <li><span class="en">One sign-in; each account sees only the systems and stores its role allows.</span><span class="vi">Đăng nhập một lần; mỗi tài khoản chỉ thấy hệ thống và store theo vai trò.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- segment table -->
+  <div class="block" id="systems">
+    <h3><span class="en">The six systems</span><span class="vi">Sáu hệ thống</span></h3>
+    <table class="ledger segments">
+      <thead><tr><th scope="col"><span class="en">System</span><span class="vi">Hệ thống</span></th><th scope="col"><span class="en">Built for</span><span class="vi">Dành cho</span></th><th scope="col"><span class="en">The question it answers</span><span class="vi">Câu hỏi nó trả lời</span></th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Sales &amp; Margin Analysis<em class="tag"><span class="en">most used</span><span class="vi">dùng nhiều nhất</span></em></th><td>Head of Controlling, CFO</td><td><span class="en">Where revenue and front margin grow or drop, by 29 departments × 3 channels × store, LFL and vs. LY, down to article. A 4-factor gross-profit bridge separates volume, channel mix, class mix and in-class margin.</span><span class="vi">Doanh thu và front margin tăng, giảm ở đâu, theo 29 ngành × 3 kênh × store, LFL và so LY, tới từng mã hàng. Bridge lãi gộp 4 yếu tố tách sản lượng, cơ cấu kênh, cơ cấu class và margin trong class.</span></td></tr>
+        <tr><th scope="row">B2B Analysis<em class="tag"><span class="en">most used</span><span class="vi">dùng nhiều nhất</span></em></th><td>Controlling</td><td><span class="en">How business-customer revenue moves by month and customer industry, and which customers are new or lost.</span><span class="vi">Doanh thu khách doanh nghiệp biến động thế nào theo tháng và ngành khách, khách nào mới, khách nào mất.</span></td></tr>
+        <tr><th scope="row">Store &amp; Category Insights</th><td><span class="en">Store managers, regional heads, merchandise heads</span><span class="vi">Store Manager, Head of Region, Head Merchandise</span></td><td><span class="en">How my own stores or my own categories are doing, and nothing outside my role.</span><span class="vi">Store hoặc ngành hàng của tôi đang ra sao, và không thấy gì ngoài phạm vi vai trò.</span></td></tr>
+        <tr><th scope="row">Finance Dashboard</th><td>CFO, Head of Controlling</td><td><span class="en">P&amp;L, balance sheet, cash flow and net working capital vs. LY and budget, with inventory, payable and receivable days.</span><span class="vi">P&amp;L, bảng cân đối, dòng tiền và vốn lưu động so LY và ngân sách, kèm số ngày tồn kho, phải trả, phải thu.</span></td></tr>
+        <tr><th scope="row">P&amp;L by Store</th><td>Controlling</td><td><span class="en">Each store's P&amp;L from net sales through GP1–GP3 to EBIT, MTD and YTD, vs. LY and last month.</span><span class="vi">P&amp;L từng store từ net sales qua GP1–GP3 tới EBIT, MTD và YTD, so LY và tháng trước.</span></td></tr>
+        <tr><th scope="row">Market News</th><td><span class="en">Everyone in the portal</span><span class="vi">Mọi người dùng Portal</span></td><td><span class="en">What happened in the market today, summarised in English and Vietnamese, plus fuel prices for transport contracts.</span><span class="vi">Thị trường hôm nay có gì, tóm tắt song ngữ, kèm giá nhiên liệu cho hợp đồng vận tải.</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- results -->
+  <div class="block results">
+    <div class="result-figure">
+      <p class="big">6</p>
+      <p><span class="en">people use it today, including the CFO, the Head of Controlling, the Controlling Manager and the MIS Director. More teams are next.</span><span class="vi">người đang dùng, trong đó có CFO, Head of Controlling, Controlling Manager và MIS Director. Sắp mở rộng thêm.</span></p>
+    </div>
+    <p class="closing"><span class="en">The CFO described the work as bringing a breath of fresh air to the company. The part I am proudest of is that it started as a tool for my own job.</span><span class="vi">CFO nhận xét công việc này mang lại một làn gió mới cho công ty. Điều tôi trân trọng nhất là nó bắt đầu chỉ từ một công cụ cho công việc của chính mình.</span></p>
+    <dl class="stack">
+      <dt>Demo</dt>
+      <dd><span class="status s-soon"><i></i><span class="en">Coming soon</span><span class="vi">Sắp có</span></span> <span class="en">A live demo running on synthetic data. No company data leaves the company.</span><span class="vi">Bản demo chạy trên dữ liệu giả lập. Không có dữ liệu nào của công ty được đưa ra ngoài.</span></dd>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ ANALYSES ============ -->
+<section id="analyses" class="analyses" aria-labelledby="an-h">
+  <header class="section-head">
+    <p class="folio">10</p>
+    <h2 id="an-h"><span class="en">Selected analyses</span><span class="vi">Một số bài phân tích</span></h2>
+    <p class="lead"><span class="en">Conclusion first, one MECE split that adds up to the total, hypotheses tested. Versions on synthetic data in progress.</span><span class="vi">Kết luận trước, một cách chia MECE cộng đúng bằng tổng, giả thuyết được kiểm chứng. Bản trên dữ liệu giả lập đang được làm.</span></p>
+  </header>
+  <div class="cases">
+    <article class="case">
+      <h3><span class="en">Why did gross profit fall when sales did not?</span><span class="vi">Vì sao lãi gộp giảm khi doanh thu không giảm?</span></h3>
+      <dl>
+        <dt><span class="en">Scope</span><span class="vi">Phạm vi</span></dt><dd><span class="en">One confectionery department, retail channel, like-for-like stores, month to date vs. LY.</span><span class="vi">Một ngành bánh kẹo, kênh bán lẻ, store LFL, MTD so LY.</span></dd>
+        <dt><span class="en">Approach</span><span class="vi">Cách làm</span></dt><dd><span class="en">Three hypotheses set first: a lunar-calendar shift, deeper promotions, rising costs. Seasonal goods split out, the rest into promotion and regular; each part split into a volume effect and a margin effect.</span><span class="vi">Đặt trước ba giả thuyết: lệch lịch âm, khuyến mãi sâu hơn, giá vốn tăng. Tách hàng mùa vụ, phần còn lại chia khuyến mãi và hàng thường; mỗi phần tách hiệu ứng sản lượng và hiệu ứng margin.</span></dd>
+        <dt><span class="en">Finding</span><span class="vi">Kết luận</span></dt><dd><span class="en">Promotions filled the gap left by seasonal goods, so sales held, but they lost more per unit, so gross profit fell. One regional hypothesis was tested and shown to be wrong.</span><span class="vi">Khuyến mãi lấp chỗ trống của hàng mùa vụ nên doanh thu giữ được, nhưng lỗ sâu hơn trên mỗi đơn vị nên lãi gộp giảm. Một giả thuyết theo vùng được kiểm và chứng minh là sai.</span></dd>
+      </dl>
+      <p class="status s-soon"><i></i><span class="en">Full report on synthetic data, coming soon</span><span class="vi">Báo cáo đầy đủ trên dữ liệu giả lập, sắp có</span></p>
+    </article>
+    <article class="case">
+      <h3><span class="en">How much does overstock and waste cost, and what fixes it?</span><span class="vi">Nhập vượt sức bán và hàng huỷ tốn bao nhiêu, sửa thế nào?</span></h3>
+      <dl>
+        <dt><span class="en">Scope</span><span class="vi">Phạm vi</span></dt><dd><span class="en">All stores and departments, the year to date.</span><span class="vi">Mọi store và ngành hàng, từ đầu năm.</span></dd>
+        <dt><span class="en">Approach</span><span class="vi">Cách làm</span></dt><dd><span class="en">Dry goods measured as capital tied up at the cost of debt, fresh goods as waste; compared with last year and with stores of the same size; causes split MECE; ABC analysis of slow lines.</span><span class="vi">Hàng khô tính là vốn bị chôn theo lãi suất vay, hàng tươi tính là tiền huỷ; so năm trước và so store cùng quy mô; tách nguyên nhân MECE; phân tích ABC hàng chậm.</span></dd>
+        <dt><span class="en">Finding</span><span class="vi">Kết luận</span></dt><dd><span class="en">Waste repeats by item and store, so it can be predicted; marking down earlier recovers more than writing off, but buying less is what actually fixes it.</span><span class="vi">Hàng huỷ lặp lại theo mã và store nên đoán trước được; giảm giá sớm thu về nhiều hơn huỷ, nhưng nhập ít lại mới là cách sửa thật.</span></dd>
+      </dl>
+      <p class="status s-soon"><i></i><span class="en">Full report on synthetic data, coming soon</span><span class="vi">Báo cáo đầy đủ trên dữ liệu giả lập, sắp có</span></p>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CAREER ============ -->
+<section id="career" class="career" aria-labelledby="ca-h">
+  <header class="section-head">
+    <p class="folio">12</p>
+    <h2 id="ca-h"><span class="en">Career</span><span class="vi">Kinh nghiệm</span></h2>
+  </header>
+  <div class="roles">
+    <article class="role">
+      <p class="when"><span class="en">Sep 2026 – now</span><span class="vi">09/2026 – nay</span></p>
+      <div>
+        <h3>Controlling Trainee <span class="at">MM Mega Market Vietnam (TCC Group)</span></h3>
+        <p class="meta"><span class="en">Thanh Giong Trainee Program, one of five trainees · working directly with the Head of Controlling</span><span class="vi">Chương trình Thanh Giong Trainee, một trong năm trainee · làm việc trực tiếp với Head of Controlling</span></p>
+        <ul>
+          <li><span class="en">Designed and built the Analytics Hub on my own: six reporting systems behind one sign-in, used by the CFO and Controlling leadership.</span><span class="vi">Tự thiết kế và xây Analytics Hub: sáu hệ thống báo cáo sau một lần đăng nhập, được CFO và lãnh đạo phòng Controlling sử dụng.</span></li>
+          <li><span class="en">Automated the P&amp;L for all 31 stores on an approved template: about a week of work down to a few clicks.</span><span class="vi">Tự động hoá P&amp;L cho cả 31 store theo mẫu được duyệt: từ khoảng một tuần còn vài cú click.</span></li>
+          <li><span class="en">Ad-hoc analyses for the Head of Controlling on profitability, promotions and inventory.</span><span class="vi">Các bài phân tích theo yêu cầu của Head of Controlling về lợi nhuận, khuyến mãi và tồn kho.</span></li>
+        </ul>
+      </div>
+    </article>
+    <article class="role">
+      <p class="when"><span class="en">2025 · 3 months</span><span class="vi">2025 · 3 tháng</span></p>
+      <div>
+        <h3>Account Intern <span class="at">Brainad Marketing Agency</span></h3>
+        <ul><li><span class="en">Coordinated client briefs with creative teams; competitor and market research for pitches.</span><span class="vi">Điều phối brief giữa đội sáng tạo và khách hàng; nghiên cứu thị trường, đối thủ cho các buổi pitch.</span></li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section id="education" class="education" aria-labelledby="ed-h">
+  <header class="section-head">
+    <p class="folio">14</p>
+    <h2 id="ed-h"><span class="en">Education and research</span><span class="vi">Học vấn và nghiên cứu</span></h2>
+  </header>
+  <div class="edu-grid">
+    <div class="degree">
+      <h3><span class="en">Bachelor of Finance, English-taught</span><span class="vi">Cử nhân Tài chính, chương trình tiếng Anh</span></h3>
+      <p class="at">University of Economics Ho Chi Minh City (UEH) · 2023 – 2026</p>
+      <dl class="mini">
+        <div><dt>GPA</dt><dd>3.58 / 4.0</dd></div>
+        <div><dt><span class="en">Classification</span><span class="vi">Xếp loại</span></dt><dd><span class="en">Very Good</span><span class="vi">Giỏi</span></dd></div>
+        <div><dt><span class="en">Thesis</span><span class="vi">Khoá luận</span></dt><dd>4.0 / 4.0</dd></div>
+        <div><dt><span class="en">Ceremony</span><span class="vi">Lễ tốt nghiệp</span></dt><dd><span class="en">Mar 2027</span><span class="vi">03/2027</span></dd></div>
+      </dl>
+      <div class="thesis">
+        <h4>Commodity and FX Volatility Transmission to the Financial Performance of Vietnamese Food and Beverage Firms: A DCC-GARCH Approach</h4>
+        <p><span class="en">30 listed food and beverage firms, 2020–2026. A stronger coffee–VND/USD correlation went with lower operating cash flow, and volatile quarters squeezed exporters' and oil users' margins. Recommendation: manage commodity and currency risk together.</span><span class="vi">30 doanh nghiệp thực phẩm – đồ uống niêm yết, 2020–2026. Tương quan giá cà phê – tỷ giá càng cao, dòng tiền hoạt động càng thấp; quý biến động mạnh làm giảm biên lãi gộp của doanh nghiệp xuất khẩu và doanh nghiệp dùng dầu. Đề xuất: quản trị rủi ro hàng hoá và tỷ giá cùng nhau.</span></p>
+      </div>
+    </div>
+    <div class="side">
+      <h3><span class="en">Research</span><span class="vi">Nghiên cứu</span></h3>
+      <ul class="plain">
+        <li><b><span class="en">US–China trade war and Asia-Pacific stock markets</span><span class="vi">Chiến tranh thương mại Mỹ – Trung và chứng khoán châu Á – Thái Bình Dương</span></b><span class="en">ARMAX-GARCH-M, DCC-GARCH. Passed UEH COBRP 2025; accepted for iCOB 2025.</span><span class="vi">ARMAX-GARCH-M, DCC-GARCH. Đạt UEH COBRP 2025; được chọn vào iCOB 2025.</span></li>
+        <li><b><span class="en">Stock market reactions to US Fed rate cuts: US vs. Vietnam</span><span class="vi">Phản ứng của chứng khoán Mỹ và Việt Nam khi Fed giảm lãi suất</span></b><span class="en">Event study, Diebold–Yilmaz spillovers. Selected to present at CELG 2025.</span><span class="vi">Event study, lan toả Diebold–Yilmaz. Được chọn trình bày tại CELG 2025.</span></li>
+      </ul>
+      <h3><span class="en">Certifications</span><span class="vi">Chứng chỉ</span></h3>
+      <ul class="plain">
+        <li><b>CFA Level I</b><span class="en">Passed on the first attempt</span><span class="vi">Đỗ lần đầu</span></li>
+        <li><b>US CMA (IMA)</b><span class="status s-progress"><i></i><span class="en">In progress</span><span class="vi">Đang học</span></span> <span class="en">Part 2 exam May 2027, Part 1 Oct 2027</span><span class="vi">Thi Part 2 tháng 5/2027, Part 1 tháng 10/2027</span></li>
+        <li><b>IELTS Academic 6.0 · Power BI Data Analyst · MOS</b></li>
+      </ul>
+      <h3><span class="en">Skills</span><span class="vi">Kỹ năng</span></h3>
+      <dl class="skills">
+        <dt><span class="en">Finance</span><span class="vi">Tài chính</span></dt><dd><span class="en">FP&amp;A, variance and LFL analysis, gross-profit bridges, store P&amp;L, working capital, retail KPIs, cohort analysis</span><span class="vi">FP&amp;A, phân tích chênh lệch và LFL, bridge lãi gộp, P&amp;L store, vốn lưu động, KPI bán lẻ, phân tích cohort</span></dd>
+        <dt><span class="en">Data</span><span class="vi">Dữ liệu</span></dt><dd><span class="en">Excel (advanced), Python (pandas), Power BI, econometrics</span><span class="vi">Excel (nâng cao), Python (pandas), Power BI, kinh tế lượng</span></dd>
+        <dt><span class="en">Build</span><span class="vi">Xây dựng</span></dt><dd>FastAPI, JavaScript, Chart.js, Git, Linux</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BACK COVER ============ -->
+<section id="contact" class="backcover" aria-labelledby="co-h">
+  <p class="folio">16</p>
+  <h2 id="co-h"><span class="en">Let's talk about your next FP&amp;A question.</span><span class="vi">Hãy cùng bàn về câu hỏi FP&amp;A tiếp theo của bạn.</span></h2>
+  <ul class="contact">
+    <li><a href="mailto:ngothuchoang150905@gmail.com">ngothuchoang150905@gmail.com</a></li>
+    <li><a href="tel:+84832600277">+84 83 260 0277</a></li>
+    <li><a href="https://www.linkedin.com/in/th%C3%BAc-ho%C3%A0ng-ng%C3%B4-92a282347" rel="noopener">LinkedIn</a></li>
+  </ul>
+  <div class="actions">
+    <a class="btn btn-primary" href="CV_NgoThucHoang.pdf" download>CV · English</a>
+    <a class="btn btn-line" href="CV_NgoThucHoang_VI.pdf" download>CV · Tiếng Việt</a>
+  </div>
+  <p class="colophon"><span class="en">Set in Be Vietnam Pro and Source Serif 4. Written by hand in HTML, CSS and JavaScript. No company data appears on this site.</span><span class="vi">Dùng font Be Vietnam Pro và Source Serif 4. Viết tay bằng HTML, CSS và JavaScript. Trang này không chứa dữ liệu nào của công ty.</span> © 2026 Ngô Thúc Hoàng</p>
+</section>
+
+</main>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
